@@ -1,0 +1,9 @@
+# Ignore raw dataset files (download instructions go in README.md)
+data/raw/
+*.csv
+!data/processed/*.csv
+
+# Ignore Python & Databricks cache
+__pycache__/
+.ipynb_checkpoints/
+.databricks/
